@@ -1,1 +1,1 @@
-![](WeChat Image_20210106182526.jpg)Welcome to the jtrajceski.github.io wiki!
+![](https://raw.githubusercontent.com/jtrajceski/jtrajceski.github.io/main/WeChat%20Image_20210106182526.jpg)
